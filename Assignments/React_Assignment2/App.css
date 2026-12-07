@@ -1,0 +1,134 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+}
+
+.product-card {
+  width: 100%;
+  max-width: 850px;
+  padding: 20px;
+  border: 1px solid #dddddd;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.product-card h2 {
+  font-size: 22px;
+  margin-bottom: 12px;
+  color: #222222;
+}
+
+.subtitle {
+  font-size: 11px;
+  color: #888888;
+  margin-bottom: 15px;
+}
+
+.button-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+button {
+  border: none;
+  padding: 7px 13px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+button:hover {
+  opacity: 0.75;
+  transform: translateY(-1px);
+}
+
+.fetch-btn {
+  background-color: #dceeff;
+  color: #1673b8;
+}
+
+.add-btn {
+  background-color: #dff5e5;
+  color: #248044;
+}
+
+.update-btn {
+  background-color: #ffe8dc;
+  color: #bd603b;
+}
+
+.delete-btn {
+  background-color: #ffdddd;
+  color: #d34444;
+}
+
+.message {
+  font-size: 14px;
+  font-weight: bold;
+  margin: 15px 0;
+}
+
+.success {
+  color: #25804a;
+}
+
+.error {
+  color: #d32f2f;
+}
+
+.product-card h3 {
+  font-size: 17px;
+  margin: 20px 0;
+  color: #333333;
+}
+
+.product-item {
+  padding: 18px 0;
+  border-top: 1px solid #e5e5e5;
+}
+
+.product-item p {
+  font-size: 14px;
+  color: #333333;
+  margin: 8px 0;
+  line-height: 1.6;
+}
+
+.footer {
+  font-size: 11px;
+  color: #888888;
+  margin-top: 12px;
+}
+
+@media (max-width: 600px) {
+  .product-card {
+    padding: 15px;
+  }
+
+  .button-group {
+    gap: 8px;
+  }
+
+  button {
+    font-size: 12px;
+  }
+}
